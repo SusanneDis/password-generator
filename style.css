@@ -1,0 +1,46 @@
+body {
+  background: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: "Poppins", sans-serif;
+  color: white;
+}
+
+button {
+  background: #00c6ff;
+  background: linear-gradient(90deg, #0072ff 0%, #00c6ff 100%);
+  border: none;
+  color: white;
+  padding: 14px 28px;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 114, 255, 0.3);
+}
+
+button:hover {
+  transform: scale(1.05);
+  box-shadow: 0 6px 20px rgba(0, 114, 255, 0.5);
+}
+
+#showPassword {
+  height: 30px;
+  margin-top: 40px;
+  background: linear-gradient(270deg, #4a5064 0%, #3a3b3f 100%);
+  backdrop-filter: blur(8px);
+  border-radius: 10px;
+  padding: 20px 30px;
+  font-size: 22px;
+  font-weight: 600;
+  letter-spacing: 2px;
+  color: #fff;
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.2);
+  min-width: 320px;
+  text-align: center;
+  word-wrap: break-word;
+  transition: all 0.3s ease;
+}
